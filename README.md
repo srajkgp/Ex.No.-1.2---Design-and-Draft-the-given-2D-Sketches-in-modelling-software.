@@ -37,6 +37,8 @@
 
  ## OUTPUT
  
- Arshini EX 1.1.pdf
+
+[Click here to view the Fusion 360 Output PDF](Arshini EX 1.1.pdf)
+ 
  ## RESULT
  Thus the given sketch is drawn and drafted using fusion 360 tool.
